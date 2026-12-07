@@ -87,7 +87,7 @@ export RESTIC_REPOSITORY={{ sq('b2:' ~ repo.uri) }}
 export B2_ACCOUNT_ID={{ sq(repo.accesskey) }}
 export B2_ACCOUNT_KEY={{ sq(repo.secretkey) }}
 {% elif repo.type == 'sftp' %}
-export RESTIC_REPOSITORY={{ sq('sftp:' ~ repo.uri) }}
+export RESTIC_REPOSITORY={{ sq(repo.uri if repo.uri.startswith('sftp:') else 'sftp:' ~ repo.uri) }}
 {% elif repo.type == 'rest' %}
 export RESTIC_REPOSITORY={{ sq('rest:' ~ repo.uri) }}
 {% elif repo.type == 'rclone' %}

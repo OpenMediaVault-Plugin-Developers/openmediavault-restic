@@ -159,7 +159,11 @@ class OMVRpcServiceRestic extends \OMV\Rpc\ServiceAbstract
                 break;
 
             case 'sftp':
-                $cmd->setEnv("RESTIC_REPOSITORY", escapeshellarg('sftp:' . $repo->get('uri')));
+                $uri = $repo->get('uri');
+                if (strpos($uri, 'sftp:') !== 0) {
+                    $uri = 'sftp:' . $uri;
+                }
+                $cmd->setEnv("RESTIC_REPOSITORY", escapeshellarg($uri));
                 break;
 
             case 'rest':

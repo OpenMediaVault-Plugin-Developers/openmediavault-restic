@@ -54,7 +54,7 @@ data:
         name: uri
         label: _("Remote path / URI")
         value: ""
-        hint: '_("S3 (AWS): bucket-name · S3 (custom endpoint): https://host/bucket or https://host:port/bucket · SFTP: user@host:/path · B2: bucket-name · REST: http://host:8000/repo · rclone: remote:path (the remote must be configured with `rclone config`)")'
+        hint: '_("S3 (AWS): bucket-name · S3 (custom endpoint): https://host/bucket or https://host:port/bucket · SFTP: user@host:/path, or sftp://user@host:port//path for another port · B2: bucket-name · REST: http://host:8000/repo · rclone: remote:path (the remote must be configured with `rclone config`)")'
         modifiers:
           - type: hidden
             constraint:
