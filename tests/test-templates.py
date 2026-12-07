@@ -394,6 +394,17 @@ class RepoMaintenanceScriptTest(ScriptTestCase):
         self.assertEqual(self.sb.read('restic-env'),
                          'RESTIC_PASSWORD=' + r['passphrase'] + '\n')
 
+    def test_sftp_uri_forms(self):
+        # Must match buildRepoEnv() in the RPC service (see test-unit.php).
+        for uri, expected in (('user@host:/srv/repo', 'sftp:user@host:/srv/repo'),
+                              ('sftp:user@host:/srv/repo', 'sftp:user@host:/srv/repo'),
+                              ('sftp://user@host:23//home/restic',
+                               'sftp://user@host:23//home/restic')):
+            with self.subTest(uri=uri):
+                script = render('restic-check.sh.j2', repo=repo(type='sftp', uri=uri),
+                                repo_path='', cachedir='')
+                self.assertIn("export RESTIC_REPOSITORY='%s'" % expected, script)
+
     def test_failed_check_fails_the_script(self):
         script = render('restic-check.sh.j2', repo=repo(),
                         repo_path=self.sb.path('repo'), cachedir='')

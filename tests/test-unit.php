@@ -350,6 +350,22 @@ foreach ([
     check("$k = '$expected'", ($env[$k] ?? null) === $expected, 'got ' . json_encode($env[$k] ?? null));
 }
 
+echo "\n=== buildRepoEnv: SFTP URI forms ===\n";
+foreach ([
+    'user@host:/srv/repo' => 'sftp:user@host:/srv/repo',
+    'sftp:user@host:/srv/repo' => 'sftp:user@host:/srv/repo',
+    'sftp://user@host:23//home/restic' => 'sftp://user@host:23//home/restic',
+    '//user@host:23//home/restic' => 'sftp://user@host:23//home/restic',
+] as $uri => $expected) {
+    $sftpRepo = new \OMV\Config\ConfigObject('conf.service.restic.repo');
+    $sftpRepo->setAssoc(['uuid' => '22222222-2222-4222-8222-222222222222', 'name' => 'sftp',
+        'type' => 'sftp', 'uri' => $uri, 'passphrase' => 'p'], false);
+    $cmd = new \OMV\System\Process(['printenv', 'RESTIC_REPOSITORY']);
+    callPrivate($service, 'buildRepoEnv', [$sftpRepo, [], &$cmd]);
+    $got = trim(shell_exec($cmd->getCommandLine()) ?? '');
+    check("$uri -> $expected", $got === $expected, 'got ' . json_encode($got));
+}
+
 echo "\n=== setRepo: unique name and shared folder, also on edit ===\n";
 $ctx = ['username' => 'admin', 'role' => OMV_ROLE_ADMINISTRATOR];
 function setRepoOk($params, $desc)
