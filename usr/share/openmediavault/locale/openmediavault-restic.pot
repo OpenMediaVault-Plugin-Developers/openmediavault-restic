@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-restic\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 23:41+0000\n"
+"POT-Creation-Date: 2026-12-21 18:57+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -473,6 +473,12 @@ msgstr ""
 msgid "Monthly"
 msgstr ""
 
+msgid "Monthly (1st, 02:00)"
+msgstr ""
+
+msgid "Monthly (1st, 03:00)"
+msgstr ""
+
 msgid "Months with one snapshot each. 0 = disabled."
 msgstr ""
 
@@ -498,6 +504,9 @@ msgid "October"
 msgstr ""
 
 msgid "One pattern or absolute path per line. See the restic docs on <a class='omv-color-primary' href='https://restic.readthedocs.io/en/stable/040_backup.html#excluding-files' target='_blank'>excluding files</a>."
+msgstr ""
+
+msgid "One pattern per line, applied to every backup job in addition to its own excludes (e.g. *.tmp, .Trash-*, .recycle). Lines starting with # are comments."
 msgstr ""
 
 msgid "Only a hash of the password is stored. When editing, leave blank to keep the current password."
@@ -692,7 +701,16 @@ msgstr ""
 msgid "Running restore test ..."
 msgstr ""
 
+msgid "S3 (AWS): bucket-name · S3 (custom endpoint): https://host/bucket or https://host:port/bucket · SFTP: user@host:/path, or sftp://user@host:port//path for another port · B2: bucket-name · REST: http://host:8000/repo · rclone: remote:path (the remote must be configured with `rclone config`)"
+msgstr ""
+
 msgid "S3 compatible"
+msgstr ""
+
+msgid "S3: Access key ID · B2: Account ID"
+msgstr ""
+
+msgid "S3: Secret access key · B2: Application key"
 msgstr ""
 
 msgid "SFTP"
@@ -759,6 +777,12 @@ msgid "Skip directories that contain a CACHEDIR.TAG file (restic --exclude-cache
 msgstr ""
 
 msgid "Skip initialisation"
+msgstr ""
+
+msgid "Skip the contents of directories that contain one of these files, one file name per line (e.g. .nobackup), in addition to the default ones in the settings."
+msgstr ""
+
+msgid "Skip the contents of directories that contain one of these files, one file name per line (e.g. .nobackup). Applies to every backup job."
 msgstr ""
 
 msgid "Snapshot ID"

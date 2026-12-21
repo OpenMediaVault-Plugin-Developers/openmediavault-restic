@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-restic\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 15:38+0000\n"
+"POT-Creation-Date: 2026-12-21 18:57+0000\n"
 "PO-Revision-Date: 2026-05-29 00:46+0000\n"
 "Last-Translator: songming <by@songming.me>, 2026\n"
 "Language-Team: Chinese (China) (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/zh_CN/)\n"
@@ -539,6 +539,12 @@ msgstr "月"
 msgid "Monthly"
 msgstr "每月"
 
+msgid "Monthly (1st, 02:00)"
+msgstr ""
+
+msgid "Monthly (1st, 03:00)"
+msgstr ""
+
 msgid "Months with one snapshot each. 0 = disabled."
 msgstr "每月各生成一个快照。0 = 禁用。"
 
@@ -574,6 +580,12 @@ msgstr ""
 "每行填写一个模式或绝对路径。请参阅<a class='omv-color-primary' "
 "href='https://restic.readthedocs.io/en/stable/040_backup.html#excluding-"
 "files' target='_blank'>restic 排除文件文档</a>。"
+
+msgid ""
+"One pattern per line, applied to every backup job in addition to its own "
+"excludes (e.g. *.tmp, .Trash-*, .recycle). Lines starting with # are "
+"comments."
+msgstr ""
 
 msgid ""
 "Only a hash of the password is stored. When editing, leave blank to keep the"
@@ -795,8 +807,22 @@ msgstr "运行备份任务中 ..."
 msgid "Running restore test ..."
 msgstr "运行恢复测试中 …"
 
+msgid ""
+"S3 (AWS): bucket-name · S3 (custom endpoint): https://host/bucket or "
+"https://host:port/bucket · SFTP: user@host:/path, or "
+"sftp://user@host:port//path for another port · B2: bucket-name · REST: "
+"http://host:8000/repo · rclone: remote:path (the remote must be configured "
+"with `rclone config`)"
+msgstr ""
+
 msgid "S3 compatible"
 msgstr "S3 兼容 "
+
+msgid "S3: Access key ID · B2: Account ID"
+msgstr ""
+
+msgid "S3: Secret access key · B2: Application key"
+msgstr ""
 
 msgid "SFTP"
 msgstr "SFTP"
@@ -866,6 +892,17 @@ msgstr "跳过包含 CACHEDIR.TAG 文件的目录（restic --exclude-caches）�
 
 msgid "Skip initialisation"
 msgstr "跳过初始化"
+
+msgid ""
+"Skip the contents of directories that contain one of these files, one file "
+"name per line (e.g. .nobackup), in addition to the default ones in the "
+"settings."
+msgstr ""
+
+msgid ""
+"Skip the contents of directories that contain one of these files, one file "
+"name per line (e.g. .nobackup). Applies to every backup job."
+msgstr ""
 
 msgid "Snapshot ID"
 msgstr "快照 ID"
