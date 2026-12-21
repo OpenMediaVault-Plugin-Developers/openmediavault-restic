@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-restic\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-21 14:39+0000\n"
+"POT-Creation-Date: 2026-12-07 15:38+0000\n"
 "PO-Revision-Date: 2026-05-29 00:46+0000\n"
 "Last-Translator: Jonatan Nyberg, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/sv/)\n"
@@ -31,8 +31,20 @@ msgstr ""
 msgid "0 = disabled."
 msgstr ""
 
+msgid "A certificate is required when TLS is enabled."
+msgstr ""
+
+msgid "A local repository requires a shared folder."
+msgstr ""
+
+msgid "A password is required."
+msgstr ""
+
 msgid "A repository must be specified."
 msgstr "Ett arkiv måste anges."
+
+msgid "A shared folder is required to enable the REST server."
+msgstr ""
 
 msgid "Access"
 msgstr ""
@@ -54,6 +66,9 @@ msgstr ""
 "Efter varje säkerhetskopiering tillämpas lagringspolicyn. Ögonblicksbilder "
 "utanför gränserna glöms bort och oanvända data rensas ur arkivet. Ange 0 i "
 "ett fält för att inaktivera den gränsen."
+
+msgid "All Repositories"
+msgstr ""
 
 msgid ""
 "All selected folders go into the same snapshot. Optional if the include list"
@@ -98,6 +113,11 @@ msgstr "Säkerhetskopieringsjobbet har sparats."
 
 msgid "Cache directory"
 msgstr "Cachekatalog"
+
+msgid ""
+"Cannot delete the repository data, its shared folder could not be resolved: "
+"%s"
+msgstr ""
 
 msgid "Certain date"
 msgstr "Visst datum"
@@ -537,6 +557,11 @@ msgstr "Namn"
 msgid "Never"
 msgstr ""
 
+msgid ""
+"No retention policy is configured for this repository. Edit the repository "
+"and set at least one keep value."
+msgstr ""
+
 msgid "Notifications"
 msgstr ""
 
@@ -649,6 +674,9 @@ msgid ""
 msgstr ""
 
 msgid "Private repositories"
+msgstr ""
+
+msgid "Private repositories require authentication."
 msgstr ""
 
 msgid "Prune"
@@ -792,6 +820,9 @@ msgstr ""
 msgid "Scheduled retention"
 msgstr ""
 
+msgid "Scheduled retention requires at least one keep value greater than 0."
+msgstr ""
+
 msgid "Secure connection"
 msgstr ""
 
@@ -800,6 +831,9 @@ msgstr "Välj ett arkiv"
 
 msgid "Select a repository."
 msgstr "Välj ett arkiv."
+
+msgid "Select at least one source folder or add paths to the include list."
+msgstr ""
 
 msgid "Select one or more shared folders to back up."
 msgstr "Välj en eller flera delade mappar som ska säkerhetskopieras."
@@ -872,6 +906,12 @@ msgstr ""
 
 msgid "Testing repository connection ..."
 msgstr "Testar anslutningen till arkivet…"
+
+msgid "The exclude and include lists must not contain control characters."
+msgstr ""
+
+msgid "The exclude if present list must not contain control characters."
+msgstr ""
 
 msgid "The latest snapshot in this repository will be restore-tested."
 msgstr ""
@@ -961,6 +1001,15 @@ msgid "Yearly"
 msgstr "Varje år"
 
 msgid "Years with one snapshot each. 0 = disabled."
+msgstr ""
+
+msgid "day of month"
+msgstr ""
+
+msgid "hour"
+msgstr ""
+
+msgid "minute"
 msgstr ""
 
 msgid "n/a"

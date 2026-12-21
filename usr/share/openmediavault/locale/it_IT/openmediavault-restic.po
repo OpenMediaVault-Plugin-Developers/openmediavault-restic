@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-restic\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-21 14:39+0000\n"
+"POT-Creation-Date: 2026-12-07 15:38+0000\n"
 "PO-Revision-Date: 2026-05-29 00:46+0000\n"
 "Last-Translator: Giovanni Scafora <scafora.giovanni@gmail.com>, 2026\n"
 "Language-Team: Italian (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/it/)\n"
@@ -32,8 +32,20 @@ msgstr "'Ogni N %s' richiede esattamente un valore maggiore di 0."
 msgid "0 = disabled."
 msgstr "0 = disabilitato."
 
+msgid "A certificate is required when TLS is enabled."
+msgstr "È richiesto un certificato quando TLS è abilitato."
+
+msgid "A local repository requires a shared folder."
+msgstr "Un repository locale richiede una cartella condivisa."
+
+msgid "A password is required."
+msgstr "È richiesta una password."
+
 msgid "A repository must be specified."
 msgstr "È necessario specificare un repository."
+
+msgid "A shared folder is required to enable the REST server."
+msgstr "È richiesta una cartella condivisa per abilitare il server REST."
 
 msgid "Access"
 msgstr "Accesso"
@@ -55,6 +67,9 @@ msgstr ""
 "Dopo ogni backup viene applicata la politica di conservazione. Gli snapshot "
 "al di fuori di questi limiti vengono rimossi e il repository viene pulito. "
 "Imposta un campo a 0 per disabilitare tale limite."
+
+msgid "All Repositories"
+msgstr "Tutti i repository"
 
 msgid ""
 "All selected folders go into the same snapshot. Optional if the include list"
@@ -101,6 +116,13 @@ msgstr "Lavoro di backup salvato."
 
 msgid "Cache directory"
 msgstr "Directory della cache"
+
+msgid ""
+"Cannot delete the repository data, its shared folder could not be resolved: "
+"%s"
+msgstr ""
+"Impossibile eliminare i dati del repository, non è stato possibile risolvere"
+" la relativa cartella condivisa: %s"
 
 msgid "Certain date"
 msgstr "Data specifica"
@@ -167,10 +189,10 @@ msgstr ""
 "ripristino viene saltato."
 
 msgid "Compare two selected snapshots"
-msgstr ""
+msgstr "Confronta i due snapshot selezionati"
 
 msgid "Comparing snapshots ..."
-msgstr ""
+msgstr "Confronto degli snapshot in corso..."
 
 msgid "Connections"
 msgstr "Connessioni"
@@ -590,6 +612,13 @@ msgstr "Nome"
 msgid "Never"
 msgstr "Mai"
 
+msgid ""
+"No retention policy is configured for this repository. Edit the repository "
+"and set at least one keep value."
+msgstr ""
+"Nessuna politica di conservazione è configurata per questo repository. "
+"Modifica il repository e imposta almeno un valore di conservazione."
+
 msgid "Notifications"
 msgstr "Notifiche"
 
@@ -724,6 +753,9 @@ msgstr ""
 
 msgid "Private repositories"
 msgstr "Repository privati"
+
+msgid "Private repositories require authentication."
+msgstr "I repository privati richiedono l'autenticazione."
 
 msgid "Prune"
 msgstr "Pulisci"
@@ -875,6 +907,11 @@ msgstr "Controllo di integrità pianificato"
 msgid "Scheduled retention"
 msgstr "Conservazione pianificata"
 
+msgid "Scheduled retention requires at least one keep value greater than 0."
+msgstr ""
+"La conservazione pianificata richiede almeno un valore di conservazione "
+"maggiore di 0."
+
 msgid "Secure connection"
 msgstr "Connessione sicura"
 
@@ -884,11 +921,16 @@ msgstr "Seleziona un repository"
 msgid "Select a repository."
 msgstr "Seleziona un repository."
 
+msgid "Select at least one source folder or add paths to the include list."
+msgstr ""
+"Seleziona almeno una cartella di origine o aggiungi dei percorsi all'elenco "
+"di inclusione."
+
 msgid "Select one or more shared folders to back up."
 msgstr "Seleziona una o più cartelle condivise di cui effettuare il backup."
 
 msgid "Select two different snapshots to compare."
-msgstr ""
+msgstr "Seleziona due snapshot diversi da confrontare."
 
 msgid ""
 "Selecting 'All Repositories' will ensure that the environment variable will "
@@ -959,6 +1001,15 @@ msgstr "Modalità di test"
 
 msgid "Testing repository connection ..."
 msgstr "Test della connessione al repository in corso..."
+
+msgid "The exclude and include lists must not contain control characters."
+msgstr ""
+"Gli elenchi di esclusione e inclusione non devono contenere caratteri di "
+"controllo."
+
+msgid "The exclude if present list must not contain control characters."
+msgstr ""
+"L'elenco escludi se presente non deve contenere caratteri di controllo."
 
 msgid "The latest snapshot in this repository will be restore-tested."
 msgstr ""
@@ -1055,6 +1106,15 @@ msgstr "Annuale"
 
 msgid "Years with one snapshot each. 0 = disabled."
 msgstr "Anni con un singolo snapshot ciascuno. 0 = disabilitato."
+
+msgid "day of month"
+msgstr "giorno del mese"
+
+msgid "hour"
+msgstr "ora"
+
+msgid "minute"
+msgstr "minuto"
 
 msgid "n/a"
 msgstr "non disponibile"

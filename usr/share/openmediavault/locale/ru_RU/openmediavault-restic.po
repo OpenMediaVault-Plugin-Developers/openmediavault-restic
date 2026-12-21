@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-restic\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-21 14:39+0000\n"
+"POT-Creation-Date: 2026-12-07 15:38+0000\n"
 "PO-Revision-Date: 2026-05-29 00:46+0000\n"
 "Last-Translator: Дмитрий <bardimnik@rambler.ru>, 2026\n"
 "Language-Team: Russian (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/ru/)\n"
@@ -24,17 +24,29 @@ msgstr ""
 msgid ""
 "'%s' is set twice. Use either the Connections field or the extended options."
 msgstr ""
-"'%s' задан дважды. Используйте либо поле «Соединения», либо расширенные "
+"«%s» задан дважды. Используйте либо поле «Соединения», либо расширенные "
 "параметры."
 
 msgid "'Every N %s' needs exactly one value greater than 0."
-msgstr "Для 'Каждые N %s' нужно ровно одно значение больше 0."
+msgstr "Для поля «Каждые N %s» нужно ровно одно значение больше 0."
 
 msgid "0 = disabled."
 msgstr "0 = отключено."
 
+msgid "A certificate is required when TLS is enabled."
+msgstr "При включённом TLS требуется SSL-сертификат."
+
+msgid "A local repository requires a shared folder."
+msgstr "Для локального репозитория требуется общий каталог."
+
+msgid "A password is required."
+msgstr "Требуется пароль."
+
 msgid "A repository must be specified."
 msgstr "Необходимо указать репозиторий."
+
+msgid "A shared folder is required to enable the REST server."
+msgstr "Для включения сервера REST требуется общий каталог."
 
 msgid "Access"
 msgstr "Доступ"
@@ -57,6 +69,9 @@ msgstr ""
 "за пределами этих ограничений удаляются (forget), а репозиторий очищается "
 "(prune). Установите значение 0, чтобы отключить соответствующее ограничение."
 
+msgid "All Repositories"
+msgstr "Все репозитории"
+
 msgid ""
 "All selected folders go into the same snapshot. Optional if the include list"
 " is set."
@@ -74,7 +89,7 @@ msgid "Apply now"
 msgstr "Применить сейчас"
 
 msgid "Applying retention policy ..."
-msgstr "Применение политики удержания ..."
+msgstr "Применение политики удержания…"
 
 msgid "April"
 msgstr "Апрель"
@@ -95,13 +110,19 @@ msgid "Backup Jobs"
 msgstr "Задания резервного копирования"
 
 msgid "Backup dry run ..."
-msgstr "Пробный запуск резервного копирования ..."
+msgstr "Пробный запуск резервного копирования…"
 
 msgid "Backup job saved."
 msgstr "Задание резервного копирования сохранено."
 
 msgid "Cache directory"
 msgstr "Каталог кэша"
+
+msgid ""
+"Cannot delete the repository data, its shared folder could not be resolved: "
+"%s"
+msgstr ""
+"Не удалось удалить данные репозитория: его общий каталог не определён: %s"
 
 msgid "Certain date"
 msgstr "Конкретная дата"
@@ -113,7 +134,7 @@ msgid "Check repository integrity"
 msgstr "Проверить целостность репозитория"
 
 msgid "Checking repository integrity ..."
-msgstr "Проверка целостности репозитория ..."
+msgstr "Проверка целостности репозитория…"
 
 msgid "Clean up after verify"
 msgstr "Очистка после проверки"
@@ -168,10 +189,10 @@ msgstr ""
 "ошибкой, тест восстановления пропускается."
 
 msgid "Compare two selected snapshots"
-msgstr ""
+msgstr "Сравнить два выбранных снимка"
 
 msgid "Comparing snapshots ..."
-msgstr ""
+msgstr "Сравнение снимков…"
 
 msgid "Connections"
 msgstr "Соединения"
@@ -386,8 +407,8 @@ msgid ""
 "Files will be restored into this shared folder. Existing files may be "
 "overwritten."
 msgstr ""
-"Файлы будут восстановлены в эту общую папку. Существующие файлы могут быть "
-"перезаписаны."
+"Файлы будут восстановлены в этот общий каталог. Существующие файлы могут "
+"быть перезаписаны."
 
 msgid "Folder holding the served repositories."
 msgstr "Папка, в которой хранятся обслуживаемые репозитории."
@@ -412,10 +433,10 @@ msgid "Forget old snapshots from every host using this repository."
 msgstr "Забыть старые снимки всех хостов, использующих этот репозиторий."
 
 msgid "Forgetting snapshots ..."
-msgstr "Удаление снимков (forget) ..."
+msgstr "Удаление снимков (forget)…"
 
 msgid "Forgetting snapshots and pruning ..."
-msgstr "Удаление снимков и очистка (prune) ..."
+msgstr "Удаление снимков и очистка (prune)…"
 
 msgid ""
 "Free the space of forgotten snapshots right away. Can take a long time on "
@@ -452,24 +473,24 @@ msgid "Inspect snapshot"
 msgstr "Просмотреть снимок"
 
 msgid "Inspecting snapshot ..."
-msgstr "Просмотр снимка ..."
+msgstr "Просмотр снимка…"
 
 msgid "Installs restic-rest-server when the changes are applied."
 msgstr "Устанавливает restic-rest-server при применении изменений."
 
 msgid "Invalid file name '%s'. Use one file name per line, without a path."
 msgstr ""
-"Недопустимое имя файла '%s'. По одному имени файла на строку, без пути."
+"Недопустимое имя файла «%s». По одному имени файла на строку, без пути."
 
 msgid "Invalid include path '%s'. Use one absolute path per line."
 msgstr ""
-"Недопустимый путь включения '%s'. По одному абсолютному пути на строку."
+"Недопустимый путь включения «%s». По одному абсолютному пути на строку."
 
 msgid ""
 "Invalid restic option '%s'. Use one backend.option=value per line, e.g. "
 "s3.region=us-east-1."
 msgstr ""
-"Недопустимый параметр restic '%s'. По одному backend.option=value на строку,"
+"Недопустимый параметр restic «%s». По одному backend.option=value на строку,"
 " например s3.region=us-east-1."
 
 msgid "Invalid tag."
@@ -535,7 +556,7 @@ msgid ""
 "Letters, digits, dot, dash and underscore. With private repositories enabled"
 " this is also the user's repository sub-path."
 msgstr ""
-"Буквы, цифры, точка, дефис и подчеркивание. При включённых частных "
+"Буквы, цифры, точка, дефис и подчёркивание. При включённых частных "
 "репозиториях это также подпуть репозитория пользователя."
 
 msgid "List files"
@@ -545,13 +566,13 @@ msgid "List files in snapshot"
 msgstr "Список файлов снимка"
 
 msgid "Listing snapshot files ..."
-msgstr "Список файлов снимка ..."
+msgstr "Список файлов снимка…"
 
 msgid "Local (shared folder)"
-msgstr "Локальный (общая папка)"
+msgstr "Локальный (общий каталог)"
 
 msgid "Location / URI"
-msgstr "Расположение / URI"
+msgstr "Расположение / URI-адрес"
 
 msgid "March"
 msgstr "Март"
@@ -590,6 +611,13 @@ msgstr "Имя"
 
 msgid "Never"
 msgstr "Никогда"
+
+msgid ""
+"No retention policy is configured for this repository. Edit the repository "
+"and set at least one keep value."
+msgstr ""
+"Для этого репозитория не настроена политика удержания. Откройте репозиторий "
+"и задайте хотя бы одно значение хранения."
 
 msgid "Notifications"
 msgstr "Уведомления"
@@ -671,7 +699,7 @@ msgid ""
 "or 500M. Leave blank to only check the repository structure. Reading data "
 "from cloud storage may incur egress costs."
 msgstr ""
-"Необязательно. Также скачать и проверить часть сохраненных данных, например "
+"Необязательно. Также скачать и проверить часть сохранённых данных, например "
 "5% или 1/7 или 500M. Оставьте пустым, чтобы проверить только структуру "
 "репозитория. Чтение данных из облачного хранилища может повлечь плату за "
 "исходящий трафик."
@@ -680,8 +708,8 @@ msgid ""
 "Optional. One restic extended option per line, passed as -o, e.g. "
 "s3.region=us-east-1. Run 'restic options' to list them."
 msgstr ""
-"Необязательно. По одному расширенному параметру restic на строку, передается"
-" как -o, например s3.region=us-east-1. Выполните 'restic options', чтобы "
+"Необязательно. По одному расширенному параметру restic на строку, передаётся"
+" как -o, например s3.region=us-east-1. Выполните «restic options», чтобы "
 "увидеть список."
 
 msgid "Optional. Only apply to snapshots from this hostname."
@@ -706,7 +734,7 @@ msgid "Paths"
 msgstr "Пути"
 
 msgid "Periodically run 'restic check' against this repository."
-msgstr "Периодически выполнять 'restic check' для этого репозитория."
+msgstr "Периодически выполнять «restic check» для этого репозитория."
 
 msgid "Port"
 msgstr "Порт"
@@ -730,6 +758,9 @@ msgstr ""
 msgid "Private repositories"
 msgstr "Частные репозитории"
 
+msgid "Private repositories require authentication."
+msgstr "Для приватных репозиториев требуется аутентификация."
+
 msgid "Prune"
 msgstr "Очистка (prune)"
 
@@ -737,7 +768,7 @@ msgid "Prune unused data from repository"
 msgstr "Очистить неиспользуемые данные репозитория"
 
 msgid "Pruning repository ..."
-msgstr "Очистка репозитория (prune) ..."
+msgstr "Очистка репозитория (prune)…"
 
 msgid "REST Server"
 msgstr "REST-сервер"
@@ -758,7 +789,7 @@ msgid "Refresh snapshot list"
 msgstr "Обновить список снимков"
 
 msgid "Remote path / URI"
-msgstr "Удалённый путь / URI"
+msgstr "Удалённый путь / URI-адрес"
 
 msgid "Remove stale locks (unlock)"
 msgstr "Удалить устаревшие блокировки (unlock)"
@@ -783,7 +814,7 @@ msgid ""
 "the shared folder? This cannot be undone."
 msgstr ""
 "Удалить этот репозиторий и безвозвратно стереть все его резервные данные из "
-"общей папки? Действие нельзя отменить."
+"общего каталога? Действие нельзя отменить."
 
 msgid "Repositories"
 msgstr "Репозитории"
@@ -812,7 +843,7 @@ msgid "Repository name"
 msgstr "Имя репозитория"
 
 msgid "Repository statistics ..."
-msgstr "Статистика репозитория ..."
+msgstr "Статистика репозитория…"
 
 msgid "Require login"
 msgstr "Требовать вход"
@@ -836,10 +867,10 @@ msgid "Restore test"
 msgstr "Тест восстановления"
 
 msgid "Restore test saved."
-msgstr "Тест восстановления сохранен."
+msgstr "Тест восстановления сохранён."
 
 msgid "Restore this snapshot to a shared folder"
-msgstr "Восстановить этот снимок в общую папку"
+msgstr "Восстановить этот снимок в общий каталог"
 
 msgid "Restoring snapshot, this may take a while…"
 msgstr "Восстановление снимка, это может занять время…"
@@ -848,7 +879,7 @@ msgid "Retention policy"
 msgstr "Политика удержания"
 
 msgid "Retention policy preview ..."
-msgstr "Предпросмотр политики удержания ..."
+msgstr "Предпросмотр политики удержания…"
 
 msgid "Run backup now"
 msgstr "Запустить резервное копирование сейчас"
@@ -857,10 +888,10 @@ msgid "Run restore test now"
 msgstr "Запустить тест восстановления сейчас"
 
 msgid "Running backup job ..."
-msgstr "Выполнение задания резервного копирования ..."
+msgstr "Выполнение задания резервного копирования…"
 
 msgid "Running restore test ..."
-msgstr "Выполнение теста восстановления ..."
+msgstr "Выполнение теста восстановления…"
 
 msgid "S3 compatible"
 msgstr "S3-совместимый"
@@ -880,6 +911,11 @@ msgstr "Запланированная проверка целостности"
 msgid "Scheduled retention"
 msgstr "Запланированное удержание"
 
+msgid "Scheduled retention requires at least one keep value greater than 0."
+msgstr ""
+"Для запланированного удержания требуется хотя бы одно значение хранения "
+"больше 0."
+
 msgid "Secure connection"
 msgstr "Защищённое соединение"
 
@@ -889,11 +925,16 @@ msgstr "Выберите репозиторий"
 msgid "Select a repository."
 msgstr "Выберите репозиторий."
 
+msgid "Select at least one source folder or add paths to the include list."
+msgstr ""
+"Выберите хотя бы один исходный каталог или добавьте пути в список включения."
+
 msgid "Select one or more shared folders to back up."
-msgstr "Выберите одну или несколько общих папок для резервного копирования."
+msgstr ""
+"Выберите одну или несколько общих каталогов для резервного копирования."
 
 msgid "Select two different snapshots to compare."
-msgstr ""
+msgstr "Выберите два разных снимка для сравнения."
 
 msgid ""
 "Selecting 'All Repositories' will ensure that the environment variable will "
@@ -918,10 +959,10 @@ msgid "Settings"
 msgstr "Настройки"
 
 msgid "Shared Folder"
-msgstr "Общая папка"
+msgstr "Общий каталог"
 
 msgid "Shared folder"
-msgstr "Общая папка"
+msgstr "Общий каталог"
 
 msgid ""
 "Skip directories that contain a CACHEDIR.TAG file (restic --exclude-caches)."
@@ -962,13 +1003,21 @@ msgid "Test mode"
 msgstr "Режим проверки"
 
 msgid "Testing repository connection ..."
-msgstr "Проверка соединения с репозиторием ..."
+msgstr "Проверка соединения с репозиторием…"
+
+msgid "The exclude and include lists must not contain control characters."
+msgstr ""
+"Списки исключения и включения не должны содержать управляющие символы."
+
+msgid "The exclude if present list must not contain control characters."
+msgstr ""
+"Список «исключать при наличии» не должен содержать управляющие символы."
 
 msgid "The latest snapshot in this repository will be restore-tested."
 msgstr "Будет проверен восстановлением последний снимок в этом репозитории."
 
 msgid "The shared folder used as the restic repository location."
-msgstr "Общая папка, используемая как расположение репозитория restic."
+msgstr "Общий каталог, используемый как расположение репозитория restic."
 
 msgid "This must be a valid Restic environment variable."
 msgstr "Это должна быть допустимая переменная окружения Restic."
@@ -993,16 +1042,16 @@ msgid "Type"
 msgstr "Тип"
 
 msgid "Unlocking repository ..."
-msgstr "Разблокировка репозитория ..."
+msgstr "Разблокировка репозитория…"
 
 msgid "Use a percentage (5%), a fraction (1/7) or a size (500M)."
 msgstr "Используйте процент (5%), долю (1/7) или размер (500M)."
 
 msgid "Use letters, digits and underscores only, not starting with a digit."
-msgstr "Только буквы, цифры и подчеркивания, не начиная с цифры."
+msgstr "Только буквы, цифры и подчёркивания, не начинающиеся с цифры."
 
 msgid "Use letters, digits, dot, dash and underscore only."
-msgstr "Только буквы, цифры, точка, дефис и подчеркивание."
+msgstr "Только буквы, цифры, точка, дефис и подчёркивание."
 
 msgid "Use one backend.option=value per line."
 msgstr "По одному backend.option=value на строку."
@@ -1023,8 +1072,8 @@ msgid ""
 "Verify restores into a per-test subdirectory inside this shared folder. "
 "Required for verify mode."
 msgstr ""
-"Проверка восстанавливает данные в подкаталог для каждого теста внутри этой "
-"общей папки. Требуется для режима проверки."
+"Проверка восстанавливает данные в подкаталог для каждого теста внутри этого "
+"общего каталога. Требуется для режима проверки."
 
 msgid "Verify target folder"
 msgstr "Целевая папка проверки"
@@ -1055,6 +1104,15 @@ msgstr "Ежегодно"
 
 msgid "Years with one snapshot each. 0 = disabled."
 msgstr "Количество лет с хранением одного снимка в год. 0 = отключено."
+
+msgid "day of month"
+msgstr "день месяца"
+
+msgid "hour"
+msgstr "час"
+
+msgid "minute"
+msgstr "минута"
 
 msgid "n/a"
 msgstr "н/д"

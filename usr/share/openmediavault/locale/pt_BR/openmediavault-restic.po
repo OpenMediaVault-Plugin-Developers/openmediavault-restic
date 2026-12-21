@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-restic\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-21 14:39+0000\n"
+"POT-Creation-Date: 2026-12-07 15:38+0000\n"
 "PO-Revision-Date: 2026-05-29 00:46+0000\n"
 "Last-Translator: Marcelo Esteves <marcelopge@gmail.com>, 2026\n"
 "Language-Team: Portuguese (Brazil) (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/pt_BR/)\n"
@@ -32,8 +32,20 @@ msgstr ""
 msgid "0 = disabled."
 msgstr ""
 
+msgid "A certificate is required when TLS is enabled."
+msgstr ""
+
+msgid "A local repository requires a shared folder."
+msgstr ""
+
+msgid "A password is required."
+msgstr ""
+
 msgid "A repository must be specified."
 msgstr "É necessário especificar um repositório."
+
+msgid "A shared folder is required to enable the REST server."
+msgstr ""
 
 msgid "Access"
 msgstr ""
@@ -51,6 +63,9 @@ msgid ""
 "After each backup the retention policy is applied. Snapshots outside these "
 "limits are forgotten and the repository is pruned. Set a field to 0 to "
 "disable that limit."
+msgstr ""
+
+msgid "All Repositories"
 msgstr ""
 
 msgid ""
@@ -95,6 +110,11 @@ msgid "Backup job saved."
 msgstr ""
 
 msgid "Cache directory"
+msgstr ""
+
+msgid ""
+"Cannot delete the repository data, its shared folder could not be resolved: "
+"%s"
 msgstr ""
 
 msgid "Certain date"
@@ -520,6 +540,11 @@ msgstr "Nome"
 msgid "Never"
 msgstr ""
 
+msgid ""
+"No retention policy is configured for this repository. Edit the repository "
+"and set at least one keep value."
+msgstr ""
+
 msgid "Notifications"
 msgstr ""
 
@@ -630,6 +655,9 @@ msgid ""
 msgstr ""
 
 msgid "Private repositories"
+msgstr ""
+
+msgid "Private repositories require authentication."
 msgstr ""
 
 msgid "Prune"
@@ -771,6 +799,9 @@ msgstr ""
 msgid "Scheduled retention"
 msgstr ""
 
+msgid "Scheduled retention requires at least one keep value greater than 0."
+msgstr ""
+
 msgid "Secure connection"
 msgstr ""
 
@@ -779,6 +810,9 @@ msgstr ""
 
 msgid "Select a repository."
 msgstr "Selecione um repositório"
+
+msgid "Select at least one source folder or add paths to the include list."
+msgstr ""
 
 msgid "Select one or more shared folders to back up."
 msgstr ""
@@ -852,6 +886,12 @@ msgid "Test mode"
 msgstr ""
 
 msgid "Testing repository connection ..."
+msgstr ""
+
+msgid "The exclude and include lists must not contain control characters."
+msgstr ""
+
+msgid "The exclude if present list must not contain control characters."
 msgstr ""
 
 msgid "The latest snapshot in this repository will be restore-tested."
@@ -940,6 +980,15 @@ msgid "Yearly"
 msgstr "Anual"
 
 msgid "Years with one snapshot each. 0 = disabled."
+msgstr ""
+
+msgid "day of month"
+msgstr ""
+
+msgid "hour"
+msgstr ""
+
+msgid "minute"
 msgstr ""
 
 msgid "n/a"

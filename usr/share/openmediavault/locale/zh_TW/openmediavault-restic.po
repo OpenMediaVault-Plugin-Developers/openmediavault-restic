@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-restic\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-21 14:39+0000\n"
+"POT-Creation-Date: 2026-12-07 15:38+0000\n"
 "PO-Revision-Date: 2026-05-29 00:46+0000\n"
 "Last-Translator: kochin <kochinc@outlook.com>, 2026\n"
 "Language-Team: Chinese (Taiwan) (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/zh_TW/)\n"
@@ -31,8 +31,20 @@ msgstr "'每個 N %s' 就只需要一個大於 0 的值。"
 msgid "0 = disabled."
 msgstr "0 = 停用。"
 
+msgid "A certificate is required when TLS is enabled."
+msgstr ""
+
+msgid "A local repository requires a shared folder."
+msgstr ""
+
+msgid "A password is required."
+msgstr ""
+
 msgid "A repository must be specified."
 msgstr "必須指定一個儲存庫。"
+
+msgid "A shared folder is required to enable the REST server."
+msgstr ""
 
 msgid "Access"
 msgstr "存取"
@@ -51,6 +63,9 @@ msgid ""
 "limits are forgotten and the repository is pruned. Set a field to 0 to "
 "disable that limit."
 msgstr "每次備份後，留存政策將被應用施行。在限定之外的快照會被遺忘，儲存庫會被修剪。設定為 0 則停用那限定。"
+
+msgid "All Repositories"
+msgstr ""
 
 msgid ""
 "All selected folders go into the same snapshot. Optional if the include list"
@@ -95,6 +110,11 @@ msgstr "備份工作已存入。"
 
 msgid "Cache directory"
 msgstr "快取目錄"
+
+msgid ""
+"Cannot delete the repository data, its shared folder could not be resolved: "
+"%s"
+msgstr ""
 
 msgid "Certain date"
 msgstr "某個日期"
@@ -526,6 +546,11 @@ msgstr "名稱"
 msgid "Never"
 msgstr "永不"
 
+msgid ""
+"No retention policy is configured for this repository. Edit the repository "
+"and set at least one keep value."
+msgstr ""
+
 msgid "Notifications"
 msgstr "通知"
 
@@ -643,6 +668,9 @@ msgstr "預覽被復原的內容，不會寫出任何檔案。這有助於驗證
 
 msgid "Private repositories"
 msgstr "私有儲存庫"
+
+msgid "Private repositories require authentication."
+msgstr ""
 
 msgid "Prune"
 msgstr "修剪"
@@ -783,6 +811,9 @@ msgstr "已預定完整性檢查"
 msgid "Scheduled retention"
 msgstr "預定留存"
 
+msgid "Scheduled retention requires at least one keep value greater than 0."
+msgstr ""
+
 msgid "Secure connection"
 msgstr "安全連線"
 
@@ -791,6 +822,9 @@ msgstr "選擇一個儲存庫"
 
 msgid "Select a repository."
 msgstr "選擇一個儲存庫。"
+
+msgid "Select at least one source folder or add paths to the include list."
+msgstr ""
 
 msgid "Select one or more shared folders to back up."
 msgstr "選擇一個或多個共享檔案夾來做備份。"
@@ -863,6 +897,12 @@ msgstr "測試模式"
 
 msgid "Testing repository connection ..."
 msgstr "測試儲存庫連線中 ..."
+
+msgid "The exclude and include lists must not contain control characters."
+msgstr ""
+
+msgid "The exclude if present list must not contain control characters."
+msgstr ""
 
 msgid "The latest snapshot in this repository will be restore-tested."
 msgstr "此儲存庫中的最新快照將接受復原測試。"
@@ -951,6 +991,15 @@ msgstr "每年"
 
 msgid "Years with one snapshot each. 0 = disabled."
 msgstr "每年有一個快照的年數。0 = 停用。"
+
+msgid "day of month"
+msgstr ""
+
+msgid "hour"
+msgstr ""
+
+msgid "minute"
+msgstr ""
 
 msgid "n/a"
 msgstr "不適用"
