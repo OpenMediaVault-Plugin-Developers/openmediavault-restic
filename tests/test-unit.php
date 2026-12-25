@@ -41,7 +41,7 @@ file_put_contents("$tmpDir/config.xml", '<?xml version="1.0" encoding="UTF-8"?>
     <repo><uuid>' . REPO_LOCAL . '</uuid><name>local1</name><type>local</type><sharedfolderref>' . SF_ONE . '</sharedfolderref><passphrase>p1</passphrase></repo>
     <repo><uuid>' . REPO_REST . '</uuid><name>rest1</name><type>rest</type><sharedfolderref></sharedfolderref><uri>http://host/repo</uri><passphrase>p2</passphrase></repo>
   </repos>
-  <snapshots></snapshots>
+  <snapshots></snapshots><restoretests></restoretests>
 </restic></services></config>
 ');
 \OMV\Environment::set('OMV_DATAMODELS_DIR', "$tmpDir/datamodels");
@@ -451,6 +451,41 @@ $r = setSnapshotResult(['excludeifpresent' => 'dir/.nobackup']);
 check('exclude-if-present rejects a path', is_string($r), json_encode($r));
 $r = setSnapshotResult(['excludeifpresent' => ".nobackup\x1b"]);
 check('exclude-if-present rejects control characters', is_string($r), json_encode($r));
+
+echo "\n=== Folder selectors left empty are submitted as null (#7) ===\n";
+$r = setSnapshotResult(['sharedfolderrefs' => null, 'fileslist' => '/data']);
+check('a job with an include list accepts null source folders',
+    is_array($r) && $r['csvsharedfolderrefs'] === '', json_encode($r));
+$r = setSnapshotResult(['sharedfolderrefs' => null]);
+check('a job without an include list still needs a source folder', is_string($r), json_encode($r));
+function setRestoreTestResult($params)
+{
+    global $service, $ctx, $rt;
+    try {
+        return $service->setRestoreTest(
+            array_merge($rt, ['uuid' => NEW_UUID, 'reporef' => REPO_LOCAL], $params), $ctx);
+    } catch (\Exception $e) {
+        return $e->getMessage();
+    }
+}
+$r = setRestoreTestResult(['mode' => 'dryrun', 'targetref' => null]);
+check('a dry-run restore test accepts a null target',
+    is_array($r) && $r['targetref'] === '', json_encode($r));
+$r = setRestoreTestResult(['mode' => 'verify', 'targetref' => null]);
+check('a verify restore test still needs a target',
+    is_string($r) && strpos($r, 'requires a target shared folder') !== false, json_encode($r));
+$r = setRestoreTestResult(['mode' => 'verify', 'targetref' => SF_ONE]);
+check('a verify restore test keeps its target',
+    is_array($r) && $r['targetref'] === SF_ONE, json_encode($r));
+// An unknown repository stops the call after validation, before restic runs.
+try {
+    $service->restoreSnapshot(['reporef' => '99999999-9999-4999-8999-999999999999',
+        'snapshotid' => 'latest', 'targetref' => null, 'dryrun' => true], $ctx);
+    check('a dry-run restore accepts a null target', false, 'no exception');
+} catch (\Exception $e) {
+    check('a dry-run restore accepts a null target',
+        strpos($e->getMessage(), 'targetref') === false, $e->getMessage());
+}
 
 echo "\n=== RPC methods ===\n";
 $registered = (new ReflectionProperty(\OMV\Rpc\ServiceAbstract::class, 'registeredMethods'));
