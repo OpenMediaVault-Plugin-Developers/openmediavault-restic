@@ -1,3 +1,10 @@
+openmediavault-restic (8.0.6) unstable; urgency=low
+
+  * Fix dry-run restores, dry-run restore tests and backup jobs with only
+    an include list being rejected when no shared folder is selected (#7)
+
+ -- OpenMediaVault Plugin Developers <plugins@omv-extras.org>  Fri, 25 Dec 2026 21:54:35 +0000
+
 openmediavault-restic (8.0.5) unstable; urgency=low
 
   * Add comparing two selected snapshots (restic diff) in the snapshot
