@@ -1031,6 +1031,10 @@ class OMVRpcServiceRestic extends \OMV\Rpc\ServiceAbstract
     public function setSnapshot($params, $context)
     {
         $this->validateMethodContext($context, ['role' => OMV_ROLE_ADMINISTRATOR]);
+        // The UI submits null for a folder selector that was left empty.
+        if (!isset($params['sharedfolderrefs'])) {
+            unset($params['sharedfolderrefs']);
+        }
         $this->validateMethodParams($params, 'rpc.restic.setsnapshot');
 
         $params['sharedfolderrefs'] = $params['sharedfolderrefs'] ?? [];
@@ -1286,6 +1290,10 @@ class OMVRpcServiceRestic extends \OMV\Rpc\ServiceAbstract
     public function restoreSnapshot($params, $context)
     {
         $this->validateMethodContext($context, ['role' => OMV_ROLE_ADMINISTRATOR]);
+        // The UI submits null for a folder selector that was left empty.
+        if (!isset($params['targetref'])) {
+            unset($params['targetref']);
+        }
         $this->validateMethodParams($params, 'rpc.restic.restoresnapshot');
 
         $db = \OMV\Config\Database::getInstance();
@@ -1405,6 +1413,10 @@ class OMVRpcServiceRestic extends \OMV\Rpc\ServiceAbstract
     public function setRestoreTest($params, $context)
     {
         $this->validateMethodContext($context, ['role' => OMV_ROLE_ADMINISTRATOR]);
+        // The UI submits null for a folder selector that was left empty.
+        if (!isset($params['targetref'])) {
+            unset($params['targetref']);
+        }
         $this->validateMethodParams($params, 'rpc.restic.setrestoretest');
 
         $this->normaliseSchedule($params);

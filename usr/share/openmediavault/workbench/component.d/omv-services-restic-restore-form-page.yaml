@@ -32,6 +32,7 @@ data:
         name: targetref
         label: _("Restore target folder")
         hint: _("Files will be restored into this shared folder. Existing files may be overwritten.")
+        value: ""
         modifiers:
           - type: hidden
             constraint:

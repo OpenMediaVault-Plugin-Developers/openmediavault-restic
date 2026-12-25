@@ -59,6 +59,7 @@ data:
         name: targetref
         label: _("Verify target folder")
         hint: _("Verify restores into a per-test subdirectory inside this shared folder. Required for verify mode.")
+        value: ""
         modifiers:
           - type: hidden
             constraint:
