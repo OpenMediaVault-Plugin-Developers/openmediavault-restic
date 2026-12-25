@@ -3,6 +3,9 @@
 # This file is distributed under the same license as the openmediavault-restic package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Heather Freelig, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
@@ -10,6 +13,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-21 18:57+0000\n"
 "PO-Revision-Date: 2026-05-29 00:46+0000\n"
+"Last-Translator: Heather Freelig, 2026\n"
 "Language-Team: Spanish (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/es/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -20,323 +24,375 @@ msgstr ""
 msgid ""
 "'%s' is set twice. Use either the Connections field or the extended options."
 msgstr ""
+"'%s' se ha establecido dos veces. Use el campo Conexiones o las opciones "
+"extendidas."
 
 msgid "'Every N %s' needs exactly one value greater than 0."
-msgstr ""
+msgstr "'Cada N %s' necesita exactamente un valor mayor que 0."
 
 msgid "0 = disabled."
-msgstr ""
+msgstr "0 = deshabilitado."
 
 msgid "A certificate is required when TLS is enabled."
-msgstr ""
+msgstr "Se requiere un certificado cuando TLS está habilitado."
 
 msgid "A local repository requires a shared folder."
-msgstr ""
+msgstr "Un repositorio local requiere una carpeta compartida."
 
 msgid "A password is required."
-msgstr ""
+msgstr "Se requiere una contraseña."
 
 msgid "A repository must be specified."
-msgstr ""
+msgstr "Se debe especificar un repositorio."
 
 msgid "A shared folder is required to enable the REST server."
-msgstr ""
+msgstr "Se requiere una carpeta compartida para habilitar el servidor REST."
 
 msgid "Access"
-msgstr ""
+msgstr "Acceso"
 
 msgid "Account ID / Access key"
-msgstr ""
+msgstr "ID de cuenta / Clave de acceso"
 
 msgid "Account key / Secret key"
-msgstr ""
+msgstr "Clave de cuenta / Clave secreta"
 
 msgid "Advanced"
-msgstr ""
+msgstr "Avanzado"
 
 msgid ""
 "After each backup the retention policy is applied. Snapshots outside these "
 "limits are forgotten and the repository is pruned. Set a field to 0 to "
 "disable that limit."
 msgstr ""
+"Después de cada copia de seguridad se aplica la política de retención. Las "
+"instantáneas fuera de estos límites se olvidan y se poda el repositorio. "
+"Establezca un campo en 0 para deshabilitar ese límite."
 
 msgid "All Repositories"
-msgstr ""
+msgstr "Todos los repositorios"
 
 msgid ""
 "All selected folders go into the same snapshot. Optional if the include list"
 " is set."
 msgstr ""
+"Todas las carpetas seleccionadas van a la misma instantánea. Opcional si se "
+"establece la lista de inclusión."
 
 msgid "Always"
-msgstr ""
+msgstr "Siempre"
 
 msgid "Append-only"
-msgstr ""
+msgstr "Solo añadir"
 
 msgid "Apply now"
-msgstr ""
+msgstr "Aplicar ahora"
 
 msgid "Applying retention policy ..."
-msgstr ""
+msgstr "Aplicando política de retención ..."
 
 msgid "April"
-msgstr ""
+msgstr "Abril"
 
 msgid "At reboot"
-msgstr ""
+msgstr "Al reiniciar"
 
 msgid "August"
-msgstr ""
+msgstr "Agosto"
 
 msgid "Backblaze B2 (native API)"
-msgstr ""
+msgstr "Backblaze B2 (API nativa)"
 
 msgid "Backend options"
-msgstr ""
+msgstr "Opciones del motor de almacenamiento"
 
 msgid "Backup Jobs"
-msgstr ""
+msgstr "Tareas de copia de seguridad"
 
 msgid "Backup dry run ..."
-msgstr ""
+msgstr "Simulación de copia de seguridad ..."
 
 msgid "Backup job saved."
-msgstr ""
+msgstr "Tarea de copia de seguridad guardada."
 
 msgid "Cache directory"
-msgstr ""
+msgstr "Directorio de caché"
 
 msgid ""
 "Cannot delete the repository data, its shared folder could not be resolved: "
 "%s"
 msgstr ""
+"No se pueden eliminar los datos del repositorio, no se pudo resolver su "
+"carpeta compartida: %s"
 
 msgid "Certain date"
-msgstr ""
+msgstr "Fecha determinada"
 
 msgid "Certificate"
-msgstr ""
+msgstr "Certificado"
 
 msgid "Check repository integrity"
-msgstr ""
+msgstr "Comprobar integridad del repositorio"
 
 msgid "Checking repository integrity ..."
-msgstr ""
+msgstr "Comprobando integridad del repositorio ..."
 
 msgid "Clean up after verify"
-msgstr ""
+msgstr "Limpiar tras verificar"
 
 msgid "Cleanup"
-msgstr ""
+msgstr "Limpieza"
 
 msgid "Clients can add snapshots but cannot delete existing data."
 msgstr ""
+"Los clientes pueden añadir instantáneas, pero no eliminar los datos "
+"existentes."
 
 msgid "Clients must log in as one of the users on the Users page."
 msgstr ""
+"Los clientes deben iniciar sesión como uno de los usuarios de la página "
+"Usuarios."
 
 msgid ""
 "Comma-separated list of tags to attach to the snapshot (e.g. daily,offsite)."
 msgstr ""
+"Lista separada por comas de etiquetas que se adjuntarán a la instantánea (p."
+" ej. daily,offsite)."
 
 msgid ""
 "Comma-separated patterns or absolute paths, e.g. *.tmp,**/node_modules."
 msgstr ""
+"Patrones separados por comas o rutas absolutas, p. ej. "
+"*.tmp,**/node_modules."
 
 msgid ""
 "Command run after the backup, even if it failed. The exit code is in "
 "RESTIC_JOB_EXIT."
 msgstr ""
+"Comando que se ejecuta después de la copia de seguridad, incluso si ha "
+"fallado. El código de salida está en RESTIC_JOB_EXIT."
 
 msgid ""
 "Command run after the restore test, even if it failed. The exit code is in "
 "RESTIC_JOB_EXIT."
 msgstr ""
+"Comando que se ejecuta después de la prueba de restauración, incluso si ha "
+"fallado. El código de salida está en RESTIC_JOB_EXIT."
 
 msgid "Command run before the backup. If it fails, the backup is skipped."
 msgstr ""
+"Comando que se ejecuta antes de la copia de seguridad. Si falla, se omite la"
+" copia de seguridad."
 
 msgid ""
 "Command run before the restore test. If it fails, the restore test is "
 "skipped."
 msgstr ""
+"Comando que se ejecuta antes de la prueba de restauración. Si falla, se "
+"omite la prueba de restauración."
 
 msgid "Compare two selected snapshots"
-msgstr ""
+msgstr "Comparar dos instantáneas seleccionadas"
 
 msgid "Comparing snapshots ..."
-msgstr ""
+msgstr "Comparando instantáneas ..."
 
 msgid "Connections"
-msgstr ""
+msgstr "Conexiones"
 
 msgid "Create"
-msgstr ""
+msgstr "Crear"
 
 msgid "Create Backup Job"
-msgstr ""
+msgstr "Crear tarea de copia de seguridad"
 
 msgid "Create Restore Test"
-msgstr ""
+msgstr "Crear prueba de restauración"
 
 msgid "Create repository"
-msgstr ""
+msgstr "Crear repositorio"
 
 msgid "Created REST server user."
-msgstr ""
+msgstr "Usuario del servidor REST creado."
 
 msgid "Created environment variable."
-msgstr ""
+msgstr "Variable de entorno creada."
 
 msgid "Created repository."
-msgstr ""
+msgstr "Repositorio creado."
 
 msgid "Daily"
-msgstr ""
+msgstr "Diariamente"
 
 msgid "Daily (02:00)"
-msgstr ""
+msgstr "Diariamente (02:00)"
 
 msgid "Daily (03:00)"
-msgstr ""
+msgstr "Diariamente (03:00)"
 
 msgid "Date / Time"
-msgstr ""
+msgstr "Fecha / Hora"
 
 msgid "Date/Time"
-msgstr ""
+msgstr "Fecha/Hora"
 
 msgid "Day of month"
-msgstr ""
+msgstr "Día del mes"
 
 msgid "Day of week"
-msgstr ""
+msgstr "Día de la semana"
 
 msgid "Days with one snapshot each. 0 = disabled."
-msgstr ""
+msgstr "Días con una instantánea cada uno. 0 = deshabilitado."
 
 msgid "December"
-msgstr ""
+msgstr "Diciembre"
 
 msgid "Default excludes"
-msgstr ""
+msgstr "Exclusiones predeterminadas"
 
 msgid "Delete repository and its data"
-msgstr ""
+msgstr "Eliminar repositorio y sus datos"
 
 msgid ""
 "Delete the restored data once the verify completes. Only the per-test "
 "subdirectory created in the target folder is removed."
 msgstr ""
+"Elimina los datos restaurados una vez finalizada la verificación. Solo se "
+"elimina el subdirectorio por prueba creado en la carpeta de destino."
 
 msgid ""
 "Directory where Restic stores its local cache. The cache speeds up "
 "operations, especially for remote repositories. Leave blank to disable "
 "caching (not recommended)."
 msgstr ""
+"Directorio donde Restic almacena su caché local. La caché acelera las "
+"operaciones, especialmente para los repositorios remotos. Déjelo en blanco "
+"para deshabilitar el almacenamiento en caché (no recomendado)."
 
 msgid "Disabled"
-msgstr ""
+msgstr "Deshabilitado"
 
 msgid "Dry run"
-msgstr ""
+msgstr "Simulación"
 
 msgid "Dry run (preview only)"
-msgstr ""
+msgstr "Simulación (solo vista previa)"
 
 msgid ""
 "Dry run previews what would be restored (fast, reads only metadata, writes "
 "nothing). Verify performs a full restore and checks each restored file's "
 "contents against the snapshot (reads all data, writes to disk)."
 msgstr ""
+"La simulación previsualiza lo que se restauraría (rápida, lee solo los "
+"metadatos, no escribe nada). Verificar realiza una restauración completa y "
+"comprueba el contenido de cada archivo restaurado con la instantánea (lee "
+"todos los datos, escribe en el disco)."
 
 msgid ""
 "Each user only sees repositories under a path named after their username."
 msgstr ""
+"Cada usuario solo ve los repositorios bajo una ruta con su nombre de "
+"usuario."
 
 msgid "Edit"
-msgstr ""
+msgstr "Editar"
 
 msgid "Edit Backup Job"
-msgstr ""
+msgstr "Editar tarea de copia de seguridad"
 
 msgid "Edit Restore Test"
-msgstr ""
+msgstr "Editar prueba de restauración"
 
 msgid "Edit repository"
-msgstr ""
+msgstr "Editar repositorio"
 
 msgid "Edited REST server user."
-msgstr ""
+msgstr "Usuario del servidor REST editado."
 
 msgid "Edited environment variable."
-msgstr ""
+msgstr "Variable de entorno editada."
 
 msgid "Edited repository."
-msgstr ""
+msgstr "Repositorio editado."
 
 msgid ""
 "Email the check output to the root user. Requires notifications to be "
 "configured."
 msgstr ""
+"Envía por correo electrónico la salida de la comprobación al usuario root. "
+"Requiere que las notificaciones estén configuradas."
 
 msgid ""
 "Email the job output to the root user (and any address aliased to it) after "
 "each scheduled run. Requires a working email/notification setup under "
 "System."
 msgstr ""
+"Envía por correo electrónico la salida de la tarea al usuario root (y a "
+"cualquier dirección con alias hacia él) tras cada ejecución programada. "
+"Requiere una configuración funcional de correo electrónico/notificaciones en"
+" Sistema."
 
 msgid ""
 "Email the restore test output to the root user (and any address aliased to "
 "it) after each scheduled run. Requires a working email/notification setup "
 "under System."
 msgstr ""
+"Envía por correo electrónico la salida de la prueba de restauración al "
+"usuario root (y a cualquier dirección con alias hacia él) tras cada "
+"ejecución programada. Requiere una configuración funcional de correo "
+"electrónico/notificaciones en Sistema."
 
 msgid ""
 "Enable or disable this backup job. Disabled jobs are skipped by the "
 "scheduler."
 msgstr ""
+"Habilita o deshabilita esta tarea de copia de seguridad. El programador "
+"omite las tareas deshabilitadas."
 
 msgid ""
 "Enable or disable this restore test. Disabled tests are skipped by the "
 "scheduler."
 msgstr ""
+"Habilita o deshabilita esta prueba de restauración. El programador omite las"
+" pruebas deshabilitadas."
 
 msgid "Enabled"
-msgstr ""
+msgstr "Habilitado"
 
 msgid ""
 "Ensure that the passphrase is strong and stored securely. It cannot be "
 "recovered if lost."
 msgstr ""
+"Asegúrese de que la frase de contraseña sea segura y se almacene de forma "
+"segura. No se puede recuperar si se pierde."
 
 msgid "Environment Variables"
-msgstr ""
+msgstr "Variables de entorno"
 
 msgid "Every N day of month"
-msgstr ""
+msgstr "Cada N días del mes"
 
 msgid "Every N hour"
-msgstr ""
+msgstr "Cada N horas"
 
 msgid "Every N minute"
-msgstr ""
+msgstr "Cada N minutos"
 
 msgid "Exclude cache directories"
-msgstr ""
+msgstr "Excluir directorios de caché"
 
 msgid "Exclude if present"
-msgstr ""
+msgstr "Excluir si está presente"
 
 msgid "Exclude list"
-msgstr ""
+msgstr "Lista de exclusión"
 
 msgid "Exclude patterns"
-msgstr ""
+msgstr "Patrones de exclusión"
 
 msgid "Extended options"
-msgstr ""
+msgstr "Opciones extendidas"
 
 msgid ""
 "Extra absolute paths to back up, one per line. See the restic docs on <a "
@@ -344,219 +400,250 @@ msgid ""
 "href='https://restic.readthedocs.io/en/stable/040_backup.html#including-"
 "files' target='_blank'>including files</a>."
 msgstr ""
+"Rutas absolutas adicionales que se respaldarán, una por línea. Consulte la "
+"documentación de restic sobre <a class='omv-color-primary' "
+"href='https://restic.readthedocs.io/en/stable/040_backup.html#including-"
+"files' target='_blank'>la inclusión de archivos</a>."
 
 msgid "February"
-msgstr ""
+msgstr "Febrero"
 
 msgid ""
 "Files will be restored into this shared folder. Existing files may be "
 "overwritten."
 msgstr ""
+"Los archivos se restaurarán en esta carpeta compartida. Los archivos "
+"existentes pueden sobrescribirse."
 
 msgid "Folder holding the served repositories."
-msgstr ""
+msgstr "Carpeta que contiene los repositorios servidos."
 
 msgid "Forget"
-msgstr ""
+msgstr "Olvidar"
 
 msgid "Forget (delete) selected snapshots"
-msgstr ""
+msgstr "Olvidar (eliminar) las instantáneas seleccionadas"
 
 msgid ""
 "Forget all snapshots outside this repository's retention policy? This cannot"
 " be undone."
 msgstr ""
+"¿Olvidar todas las instantáneas fuera de la política de retención de este "
+"repositorio? Esta acción no se puede deshacer."
 
 msgid "Forget and prune"
-msgstr ""
+msgstr "Olvidar y podar"
 
 msgid "Forget old snapshots from every host using this repository."
 msgstr ""
+"Olvidar las instantáneas antiguas de todos los anfitriones que utilizan este"
+" repositorio."
 
 msgid "Forgetting snapshots ..."
-msgstr ""
+msgstr "Olvidando instantáneas ..."
 
 msgid "Forgetting snapshots and pruning ..."
-msgstr ""
+msgstr "Olvidando instantáneas y podando ..."
 
 msgid ""
 "Free the space of forgotten snapshots right away. Can take a long time on "
 "large repositories."
 msgstr ""
+"Libera de inmediato el espacio de las instantáneas olvidadas. Puede tardar "
+"mucho tiempo en repositorios grandes."
 
 msgid "Friday"
-msgstr ""
+msgstr "Viernes"
 
 msgid "Help"
-msgstr ""
+msgstr "Ayuda"
 
 msgid "Hooks"
-msgstr ""
+msgstr "Ganchos"
 
 msgid "Hostname"
-msgstr ""
+msgstr "Nombre de host"
 
 msgid "Hour"
-msgstr ""
+msgstr "Hora"
 
 msgid "Hourly"
-msgstr ""
+msgstr "Cada hora"
 
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 msgid "Include list"
-msgstr ""
+msgstr "Lista de inclusión"
 
 msgid "Inspect snapshot"
-msgstr ""
+msgstr "Inspeccionar instantánea"
 
 msgid "Inspecting snapshot ..."
-msgstr ""
+msgstr "Inspeccionando instantánea ..."
 
 msgid "Installs restic-rest-server when the changes are applied."
-msgstr ""
+msgstr "Instala restic-rest-server cuando se aplican los cambios."
 
 msgid "Invalid file name '%s'. Use one file name per line, without a path."
 msgstr ""
+"Nombre de archivo no válido '%s'. Use un nombre de archivo por línea, sin "
+"ruta."
 
 msgid "Invalid include path '%s'. Use one absolute path per line."
-msgstr ""
+msgstr "Ruta de inclusión no válida '%s'. Use una ruta absoluta por línea."
 
 msgid ""
 "Invalid restic option '%s'. Use one backend.option=value per line, e.g. "
 "s3.region=us-east-1."
 msgstr ""
+"Opción de restic no válida '%s'. Use una backend.option=value por línea, p. "
+"ej. s3.region=us-east-1."
 
 msgid "Invalid tag."
-msgstr ""
+msgstr "Etiqueta no válida."
 
 msgid "January"
-msgstr ""
+msgstr "Enero"
 
 msgid "Job"
-msgstr ""
+msgstr "Tarea"
 
 msgid "Job name"
-msgstr ""
+msgstr "Nombre de la tarea"
 
 msgid "July"
-msgstr ""
+msgstr "Julio"
 
 msgid "June"
-msgstr ""
+msgstr "Junio"
 
 msgid "Keep daily"
-msgstr ""
+msgstr "Conservar diarias"
 
 msgid "Keep last N"
-msgstr ""
+msgstr "Conservar las últimas N"
 
 msgid "Keep monthly"
-msgstr ""
+msgstr "Conservar mensuales"
 
 msgid "Keep one snapshot per day for this many days (0 = disabled)."
 msgstr ""
+"Conservar una instantánea al día durante este número de días (0 = "
+"deshabilitado)."
 
 msgid "Keep one snapshot per month for this many months (0 = disabled)."
 msgstr ""
+"Conservar una instantánea al mes durante este número de meses (0 = "
+"deshabilitado)."
 
 msgid "Keep one snapshot per week for this many weeks (0 = disabled)."
 msgstr ""
+"Conservar una instantánea a la semana durante este número de semanas (0 = "
+"deshabilitado)."
 
 msgid "Keep one snapshot per year for this many years (0 = disabled)."
 msgstr ""
+"Conservar una instantánea al año durante este número de años (0 = "
+"deshabilitado)."
 
 msgid "Keep this many of the most recent snapshots (0 = disabled)."
 msgstr ""
+"Conservar este número de las instantáneas más recientes (0 = deshabilitado)."
 
 msgid "Keep weekly"
-msgstr ""
+msgstr "Conservar semanales"
 
 msgid "Keep yearly"
-msgstr ""
+msgstr "Conservar anuales"
 
 msgid "Last snapshot"
-msgstr ""
+msgstr "Última instantánea"
 
 msgid ""
 "Letters, digits, dot, dash and underscore. With private repositories enabled"
 " this is also the user's repository sub-path."
 msgstr ""
+"Letras, dígitos, punto, guion y guion bajo. Con los repositorios privados "
+"habilitados, esta es también la subruta del repositorio del usuario."
 
 msgid "List files"
-msgstr ""
+msgstr "Listar archivos"
 
 msgid "List files in snapshot"
-msgstr ""
+msgstr "Listar archivos en la instantánea"
 
 msgid "Listing snapshot files ..."
-msgstr ""
+msgstr "Listando archivos de la instantánea ..."
 
 msgid "Local (shared folder)"
-msgstr ""
+msgstr "Local (carpeta compartida)"
 
 msgid "Location / URI"
-msgstr ""
+msgstr "Ubicación / URI"
 
 msgid "March"
-msgstr ""
+msgstr "Marzo"
 
 msgid "Maximum number of concurrent backend connections. 0 = restic default."
 msgstr ""
+"Número máximo de conexiones simultáneas al motor de almacenamiento. 0 = "
+"valor predeterminado de restic."
 
 msgid "May"
-msgstr ""
+msgstr "Mayo"
 
 msgid "Message"
-msgstr ""
+msgstr "Mensaje"
 
 msgid "Minute"
-msgstr ""
+msgstr "Minuto"
 
 msgid "Mode"
-msgstr ""
+msgstr "Modo"
 
 msgid "Monday"
-msgstr ""
+msgstr "Lunes"
 
 msgid "Month"
-msgstr ""
+msgstr "Mes"
 
 msgid "Monthly"
-msgstr ""
+msgstr "Mensualmente"
 
 msgid "Monthly (1st, 02:00)"
-msgstr ""
+msgstr "Mensualmente (día 1, 02:00)"
 
 msgid "Monthly (1st, 03:00)"
-msgstr ""
+msgstr "Mensualmente (día 1, 03:00)"
 
 msgid "Months with one snapshot each. 0 = disabled."
-msgstr ""
+msgstr "Meses con una instantánea cada uno. 0 = deshabilitado."
 
 msgid "Name"
-msgstr ""
+msgstr "Nombre"
 
 msgid "Never"
-msgstr ""
+msgstr "Nunca"
 
 msgid ""
 "No retention policy is configured for this repository. Edit the repository "
 "and set at least one keep value."
 msgstr ""
+"No hay ninguna política de retención configurada para este repositorio. "
+"Edite el repositorio y establezca al menos un valor de conservación."
 
 msgid "Notifications"
-msgstr ""
+msgstr "Notificaciones"
 
 msgid "November"
-msgstr ""
+msgstr "Noviembre"
 
 msgid "OMV-Extras Wiki"
-msgstr ""
+msgstr "Wiki de OMV-Extras"
 
 msgid "October"
-msgstr ""
+msgstr "Octubre"
 
 msgid ""
 "One pattern or absolute path per line. See the restic docs on <a class='omv-"
@@ -564,229 +651,269 @@ msgid ""
 "href='https://restic.readthedocs.io/en/stable/040_backup.html#excluding-"
 "files' target='_blank'>excluding files</a>."
 msgstr ""
+"Un patrón o ruta absoluta por línea. Consulte la documentación de restic "
+"sobre <a class='omv-color-primary' "
+"href='https://restic.readthedocs.io/en/stable/040_backup.html#excluding-"
+"files' target='_blank'>la exclusión de archivos</a>."
 
 msgid ""
 "One pattern per line, applied to every backup job in addition to its own "
 "excludes (e.g. *.tmp, .Trash-*, .recycle). Lines starting with # are "
 "comments."
 msgstr ""
+"Un patrón por línea, aplicado a cada tarea de copia de seguridad además de "
+"sus propias exclusiones (p. ej. *.tmp, .Trash-*, .recycle). Las líneas que "
+"empiezan por # son comentarios."
 
 msgid ""
 "Only a hash of the password is stored. When editing, leave blank to keep the"
 " current password."
 msgstr ""
+"Solo se almacena un hash de la contraseña. Al editar, déjelo en blanco para "
+"conservar la contraseña actual."
 
 msgid "Only host"
-msgstr ""
+msgstr "Solo anfitrión"
 
 msgid "Only on error"
-msgstr ""
+msgstr "Solo en caso de error"
 
 msgid ""
 "Only restore files matching this path prefix within the snapshot (e.g. "
 "/home/user/documents)."
 msgstr ""
+"Restaurar solo los archivos que coincidan con este prefijo de ruta dentro de"
+" la instantánea (p. ej. /home/user/documents)."
 
 msgid ""
 "Only restore-test files matching this path prefix within the snapshot (e.g. "
 "/home/user/documents). Leave blank to test the whole snapshot."
 msgstr ""
+"Probar la restauración solo de los archivos que coincidan con este prefijo "
+"de ruta dentro de la instantánea (p. ej. /home/user/documents). Déjelo en "
+"blanco para probar toda la instantánea."
 
 msgid "Only send an email if the scheduled job exits with an error."
 msgstr ""
+"Enviar un correo electrónico solo si la tarea programada finaliza con un "
+"error."
 
 msgid ""
 "Only send an email if the scheduled restore test exits with an error (i.e. "
 "the backup could not be restored/verified)."
 msgstr ""
+"Enviar un correo electrónico solo si la prueba de restauración programada "
+"finaliza con un error (es decir, si la copia de seguridad no se pudo "
+"restaurar/verificar)."
 
 msgid "Only tag"
-msgstr ""
+msgstr "Solo etiqueta"
 
 msgid "Optional human-readable name for this backup job."
-msgstr ""
+msgstr "Nombre legible opcional para esta tarea de copia de seguridad."
 
 msgid "Optional human-readable name for this restore test."
-msgstr ""
+msgstr "Nombre legible opcional para esta prueba de restauración."
 
 msgid ""
 "Optional. Also download and verify part of the stored data, e.g. 5% or 1/7 "
 "or 500M. Leave blank to only check the repository structure. Reading data "
 "from cloud storage may incur egress costs."
 msgstr ""
+"Opcional. Descarga y verifica también una parte de los datos almacenados, p."
+" ej. 5% o 1/7 o 500M. Déjelo en blanco para comprobar únicamente la "
+"estructura del repositorio. La lectura de datos desde el almacenamiento en "
+"la nube puede generar costes de salida."
 
 msgid ""
 "Optional. One restic extended option per line, passed as -o, e.g. "
 "s3.region=us-east-1. Run 'restic options' to list them."
 msgstr ""
+"Opcional. Una opción extendida de restic por línea, pasada como -o, p. ej. "
+"s3.region=us-east-1. Ejecute 'restic options' para listarlas."
 
 msgid "Optional. Only apply to snapshots from this hostname."
-msgstr ""
+msgstr "Opcional. Aplicar solo a las instantáneas de este nombre de host."
 
 msgid "Optional. Only apply to snapshots with this tag."
-msgstr ""
+msgstr "Opcional. Aplicar solo a las instantáneas con esta etiqueta."
 
 msgid "Options"
-msgstr ""
+msgstr "Opciones"
 
 msgid "Passphrase"
-msgstr ""
+msgstr "Frase de contraseña"
 
 msgid "Password"
-msgstr ""
+msgstr "Contraseña"
 
 msgid "Path filter (optional)"
-msgstr ""
+msgstr "Filtro de ruta (opcional)"
 
 msgid "Paths"
-msgstr ""
+msgstr "Rutas"
 
 msgid "Periodically run 'restic check' against this repository."
-msgstr ""
+msgstr "Ejecutar periódicamente 'restic check' en este repositorio."
 
 msgid "Port"
-msgstr ""
+msgstr "Puerto"
 
 msgid "Post-script"
-msgstr ""
+msgstr "Script posterior"
 
 msgid "Pre-script"
-msgstr ""
+msgstr "Script anterior"
 
 msgid "Preview (dry run)"
-msgstr ""
+msgstr "Vista previa (simulación)"
 
 msgid ""
 "Preview what would be restored without writing any files. Useful for "
 "verifying a snapshot's contents are intact and browsable."
 msgstr ""
+"Previsualiza lo que se restauraría sin escribir ningún archivo. Resulta útil"
+" para verificar que el contenido de una instantánea esté intacto y sea "
+"navegable."
 
 msgid "Private repositories"
-msgstr ""
+msgstr "Repositorios privados"
 
 msgid "Private repositories require authentication."
-msgstr ""
+msgstr "Los repositorios privados requieren autenticación."
 
 msgid "Prune"
-msgstr ""
+msgstr "Podar"
 
 msgid "Prune unused data from repository"
-msgstr ""
+msgstr "Podar datos no utilizados del repositorio"
 
 msgid "Pruning repository ..."
-msgstr ""
+msgstr "Podando repositorio ..."
 
 msgid "REST Server"
-msgstr ""
+msgstr "Servidor REST"
 
 msgid "REST Users"
-msgstr ""
+msgstr "Usuarios REST"
 
 msgid "REST server"
-msgstr ""
+msgstr "Servidor REST"
 
 msgid "Read data subset"
-msgstr ""
+msgstr "Leer subconjunto de datos"
 
 msgid "Recommended when login is required."
-msgstr ""
+msgstr "Recomendado cuando se requiere iniciar sesión."
 
 msgid "Refresh snapshot list"
-msgstr ""
+msgstr "Actualizar lista de instantáneas"
 
 msgid "Remote path / URI"
-msgstr ""
+msgstr "Ruta remota / URI"
 
 msgid "Remove stale locks (unlock)"
-msgstr ""
+msgstr "Eliminar bloqueos obsoletos (desbloquear)"
 
 msgid ""
 "Remove the selected snapshots and prune the data no longer referenced by any"
 " snapshot? This cannot be undone and may take a long time."
 msgstr ""
+"¿Eliminar las instantáneas seleccionadas y podar los datos a los que ya no "
+"hace referencia ninguna instantánea? Esta acción no se puede deshacer y "
+"puede tardar mucho tiempo."
 
 msgid ""
 "Remove the selected snapshots from the repository? The data they reference "
 "is kept until the repository is pruned."
 msgstr ""
+"¿Eliminar las instantáneas seleccionadas del repositorio? Los datos a los "
+"que hacen referencia se conservan hasta que se poda el repositorio."
 
 msgid ""
 "Remove this repository and permanently delete all of its backup data from "
 "the shared folder? This cannot be undone."
 msgstr ""
+"¿Eliminar este repositorio y eliminar permanentemente todos sus datos de "
+"copia de seguridad de la carpeta compartida? Esta acción no se puede "
+"deshacer."
 
 msgid "Repositories"
-msgstr ""
+msgstr "Repositorios"
 
 msgid "Repository"
-msgstr ""
+msgstr "Repositorio"
 
 msgid "Repository Snapshots"
-msgstr ""
+msgstr "Instantáneas del repositorio"
 
 msgid ""
 "Repository is in use. Please delete the backup jobs associated with this "
 "repository first."
 msgstr ""
+"El repositorio está en uso. Elimine primero las tareas de copia de seguridad"
+" asociadas a este repositorio."
 
 msgid ""
 "Repository is in use. Please delete the restore tests associated with this "
 "repository first."
 msgstr ""
+"El repositorio está en uso. Elimine primero las pruebas de restauración "
+"asociadas a este repositorio."
 
 msgid "Repository name"
-msgstr ""
+msgstr "Nombre del repositorio"
 
 msgid "Repository statistics ..."
-msgstr ""
+msgstr "Estadísticas del repositorio ..."
 
 msgid "Require login"
-msgstr ""
+msgstr "Requerir inicio de sesión"
 
 msgid "Restic"
-msgstr ""
+msgstr "Restic"
 
 msgid "Restic documentation"
-msgstr ""
+msgstr "Documentación de Restic"
 
 msgid "Restore Snapshot"
-msgstr ""
+msgstr "Restaurar instantánea"
 
 msgid "Restore Tests"
-msgstr ""
+msgstr "Pruebas de restauración"
 
 msgid "Restore target folder"
-msgstr ""
+msgstr "Carpeta de destino de restauración"
 
 msgid "Restore test"
-msgstr ""
+msgstr "Prueba de restauración"
 
 msgid "Restore test saved."
-msgstr ""
+msgstr "Prueba de restauración guardada."
 
 msgid "Restore this snapshot to a shared folder"
-msgstr ""
+msgstr "Restaurar esta instantánea en una carpeta compartida"
 
 msgid "Restoring snapshot, this may take a while…"
-msgstr ""
+msgstr "Restaurando instantánea, esto puede tardar un rato…"
 
 msgid "Retention policy"
-msgstr ""
+msgstr "Política de retención"
 
 msgid "Retention policy preview ..."
-msgstr ""
+msgstr "Vista previa de la política de retención ..."
 
 msgid "Run backup now"
-msgstr ""
+msgstr "Ejecutar copia de seguridad ahora"
 
 msgid "Run restore test now"
-msgstr ""
+msgstr "Ejecutar prueba de restauración ahora"
 
 msgid "Running backup job ..."
-msgstr ""
+msgstr "Ejecutando tarea de copia de seguridad ..."
 
 msgid "Running restore test ..."
-msgstr ""
+msgstr "Ejecutando prueba de restauración ..."
 
 msgid ""
 "S3 (AWS): bucket-name · S3 (custom endpoint): https://host/bucket or "
@@ -795,234 +922,264 @@ msgid ""
 "http://host:8000/repo · rclone: remote:path (the remote must be configured "
 "with `rclone config`)"
 msgstr ""
+"S3 (AWS): bucket-name · S3 (punto de conexión personalizado): "
+"https://host/bucket o https://host:port/bucket · SFTP: user@host:/path, o "
+"sftp://user@host:port//path para otro puerto · B2: bucket-name · REST: "
+"http://host:8000/repo · rclone: remote:path (el remoto debe configurarse con"
+" rclone config)"
 
 msgid "S3 compatible"
-msgstr ""
+msgstr "Compatible con S3"
 
 msgid "S3: Access key ID · B2: Account ID"
-msgstr ""
+msgstr "S3: ID de clave de acceso · B2: ID de cuenta"
 
 msgid "S3: Secret access key · B2: Application key"
-msgstr ""
+msgstr "S3: Clave de acceso secreta · B2: Clave de aplicación"
 
 msgid "SFTP"
-msgstr ""
+msgstr "SFTP"
 
 msgid "Saturday"
-msgstr ""
+msgstr "Sábado"
 
 msgid "Schedule"
-msgstr ""
+msgstr "Programación"
 
 msgid "Scheduled integrity check"
-msgstr ""
+msgstr "Comprobación de integridad programada"
 
 msgid "Scheduled retention"
-msgstr ""
+msgstr "Retención programada"
 
 msgid "Scheduled retention requires at least one keep value greater than 0."
 msgstr ""
+"La retención programada requiere al menos un valor de conservación mayor que"
+" 0."
 
 msgid "Secure connection"
-msgstr ""
+msgstr "Conexión segura"
 
 msgid "Select a repository"
-msgstr ""
+msgstr "Seleccione un repositorio"
 
 msgid "Select a repository."
-msgstr ""
+msgstr "Seleccione un repositorio."
 
 msgid "Select at least one source folder or add paths to the include list."
 msgstr ""
+"Seleccione al menos una carpeta de origen o añada rutas a la lista de "
+"inclusión."
 
 msgid "Select one or more shared folders to back up."
 msgstr ""
+"Seleccione una o más carpetas compartidas para hacer copia de seguridad."
 
 msgid "Select two different snapshots to compare."
-msgstr ""
+msgstr "Seleccione dos instantáneas diferentes para comparar."
 
 msgid ""
 "Selecting 'All Repositories' will ensure that the environment variable will "
 "be applied to all repositories."
 msgstr ""
+"Al seleccionar 'Todos los repositorios' se garantizará que la variable de "
+"entorno se aplique a todos los repositorios."
 
 msgid "Send command output via email"
-msgstr ""
+msgstr "Enviar salida del comando por correo electrónico"
 
 msgid "Send email"
-msgstr ""
+msgstr "Enviar correo electrónico"
 
 msgid "Send email on error only"
-msgstr ""
+msgstr "Enviar correo electrónico solo en caso de error"
 
 msgid "September"
-msgstr ""
+msgstr "Septiembre"
 
 msgid "Settings"
-msgstr ""
+msgstr "Ajustes"
 
 msgid "Shared Folder"
-msgstr ""
+msgstr "Carpeta compartida"
 
 msgid "Shared folder"
-msgstr ""
+msgstr "Carpeta compartida"
 
 msgid ""
 "Skip directories that contain a CACHEDIR.TAG file (restic --exclude-caches)."
 msgstr ""
+"Omitir los directorios que contengan un archivo CACHEDIR.TAG (restic "
+"--exclude-caches)."
 
 msgid "Skip initialisation"
-msgstr ""
+msgstr "Omitir inicialización"
 
 msgid ""
 "Skip the contents of directories that contain one of these files, one file "
 "name per line (e.g. .nobackup), in addition to the default ones in the "
 "settings."
 msgstr ""
+"Omitir el contenido de los directorios que contengan uno de estos archivos, "
+"un nombre de archivo por línea (p. ej. .nobackup), además de los "
+"predeterminados en los ajustes."
 
 msgid ""
 "Skip the contents of directories that contain one of these files, one file "
 "name per line (e.g. .nobackup). Applies to every backup job."
 msgstr ""
+"Omitir el contenido de los directorios que contengan uno de estos archivos, "
+"un nombre de archivo por línea (p. ej. .nobackup). Se aplica a cada tarea de"
+" copia de seguridad."
 
 msgid "Snapshot ID"
-msgstr ""
+msgstr "ID de instantánea"
 
 msgid "Source & Destination"
-msgstr ""
+msgstr "Origen y destino"
 
 msgid "Source folders"
-msgstr ""
+msgstr "Carpetas de origen"
 
 msgid "Summary"
-msgstr ""
+msgstr "Resumen"
 
 msgid "Sunday"
-msgstr ""
+msgstr "Domingo"
 
 msgid "TLS enabled"
-msgstr ""
+msgstr "TLS habilitado"
 
 msgid "Tags"
-msgstr ""
+msgstr "Etiquetas"
 
 msgid "Target folder"
-msgstr ""
+msgstr "Carpeta de destino"
 
 msgid "Test connection"
-msgstr ""
+msgstr "Probar conexión"
 
 msgid "Test mode"
-msgstr ""
+msgstr "Modo de prueba"
 
 msgid "Testing repository connection ..."
-msgstr ""
+msgstr "Probando conexión del repositorio ..."
 
 msgid "The exclude and include lists must not contain control characters."
 msgstr ""
+"Las listas de exclusión e inclusión no deben contener caracteres de control."
 
 msgid "The exclude if present list must not contain control characters."
 msgstr ""
+"La lista de exclusión si está presente no debe contener caracteres de "
+"control."
 
 msgid "The latest snapshot in this repository will be restore-tested."
 msgstr ""
+"Se realizará una prueba de restauración de la última instantánea de este "
+"repositorio."
 
 msgid "The shared folder used as the restic repository location."
 msgstr ""
+"La carpeta compartida utilizada como ubicación del repositorio de restic."
 
 msgid "This must be a valid Restic environment variable."
-msgstr ""
+msgstr "Debe ser una variable de entorno de Restic válida."
 
 msgid "Thursday"
-msgstr ""
+msgstr "Jueves"
 
 msgid ""
 "Tick this to import an existing restic repository. The passphrase must match"
 " the one already used by that repository."
 msgstr ""
+"Marque esta casilla para importar un repositorio de restic existente. La "
+"frase de contraseña debe coincidir con la que ya utiliza ese repositorio."
 
 msgid "Time of execution"
-msgstr ""
+msgstr "Hora de ejecución"
 
 msgid "Tuesday"
-msgstr ""
+msgstr "Martes"
 
 msgid "Type"
-msgstr ""
+msgstr "Tipo"
 
 msgid "Unlocking repository ..."
-msgstr ""
+msgstr "Desbloqueando repositorio ..."
 
 msgid "Use a percentage (5%), a fraction (1/7) or a size (500M)."
-msgstr ""
+msgstr "Use un porcentaje (5%), una fracción (1/7) o un tamaño (500M)."
 
 msgid "Use letters, digits and underscores only, not starting with a digit."
-msgstr ""
+msgstr "Use solo letras, dígitos y guiones bajos, sin empezar por un dígito."
 
 msgid "Use letters, digits, dot, dash and underscore only."
-msgstr ""
+msgstr "Use solo letras, dígitos, punto, guion y guion bajo."
 
 msgid "Use one backend.option=value per line."
-msgstr ""
+msgstr "Use una backend.option=value por línea."
 
 msgid "Username"
-msgstr ""
+msgstr "Nombre de usuario"
 
 msgid "Users"
-msgstr ""
+msgstr "Usuarios"
 
 msgid "Value"
-msgstr ""
+msgstr "Valor"
 
 msgid "Verify (full restore + checksum)"
-msgstr ""
+msgstr "Verificar (restauración completa + suma de comprobación)"
 
 msgid ""
 "Verify restores into a per-test subdirectory inside this shared folder. "
 "Required for verify mode."
 msgstr ""
+"La verificación se restaura en un subdirectorio por prueba dentro de esta "
+"carpeta compartida. Requerido para el modo de verificación."
 
 msgid "Verify target folder"
-msgstr ""
+msgstr "Carpeta de destino de verificación"
 
 msgid "View repository statistics"
-msgstr ""
+msgstr "Ver estadísticas del repositorio"
 
 msgid "View snapshots stored in this repository"
-msgstr ""
+msgstr "Ver instantáneas almacenadas en este repositorio"
 
 msgid "Wednesday"
-msgstr ""
+msgstr "Miércoles"
 
 msgid "Weekly"
-msgstr ""
+msgstr "Semanalmente"
 
 msgid "Weekly (Sunday 02:00)"
-msgstr ""
+msgstr "Semanalmente (domingo, 02:00)"
 
 msgid "Weekly (Sunday 03:00)"
-msgstr ""
+msgstr "Semanalmente (domingo, 03:00)"
 
 msgid "Weeks with one snapshot each. 0 = disabled."
-msgstr ""
+msgstr "Semanas con una instantánea cada una. 0 = deshabilitado."
 
 msgid "Yearly"
-msgstr ""
+msgstr "Anualmente"
 
 msgid "Years with one snapshot each. 0 = disabled."
-msgstr ""
+msgstr "Años con una instantánea cada uno. 0 = deshabilitado."
 
 msgid "day of month"
-msgstr ""
+msgstr "día del mes"
 
 msgid "hour"
-msgstr ""
+msgstr "hora"
 
 msgid "minute"
-msgstr ""
+msgstr "minuto"
 
 msgid "n/a"
-msgstr ""
+msgstr "n/d"
 
 msgid "rclone remote"
-msgstr ""
+msgstr "Remoto de rclone"
